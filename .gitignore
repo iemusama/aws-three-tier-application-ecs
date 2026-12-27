@@ -1,0 +1,13 @@
+*.tfstate
+*.tfstate.*
+.terraform/
+*.tfvars
+!*.tfvars.example
+.env
+*.pem
+*.key
+__pycache__/
+node_modules/
+.vagrant/
+*.log
+.DS_Store
